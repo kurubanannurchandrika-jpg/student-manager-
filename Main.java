@@ -170,7 +170,7 @@ public class Main {
         }
     }
 
-    // Find class topper
+    
     public static void findTopper() {
 
         if (students.isEmpty()) {
