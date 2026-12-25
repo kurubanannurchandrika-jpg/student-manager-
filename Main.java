@@ -2,7 +2,7 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 
-// Student class
+
 class Student {
 
     private String name;
